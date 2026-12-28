@@ -1,0 +1,170 @@
+{
+  "V5_chassis_left_19in.stl": {
+    "extents_mm": [
+      249.3,
+      205.0,
+      88.1
+    ],
+    "bounds_x": [
+      0.0,
+      249.3
+    ],
+    "bounds_y": [
+      0.0,
+      205.0
+    ],
+    "z_range": [
+      0.0,
+      88.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 1347.16,
+    "fits_256": true,
+    "overhang_mm2": 400.3
+  },
+  "V5_chassis_right_19in.stl": {
+    "extents_mm": [
+      241.3,
+      205.0,
+      88.1
+    ],
+    "bounds_x": [
+      241.3,
+      482.6
+    ],
+    "bounds_y": [
+      0.0,
+      205.0
+    ],
+    "z_range": [
+      0.0,
+      88.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 999.42,
+    "fits_256": true,
+    "overhang_mm2": 709.9
+  },
+  "V5_lid_left_sealed.stl": {
+    "extents_mm": [
+      222.1,
+      198.3,
+      19.57
+    ],
+    "bounds_x": [
+      19.2,
+      241.3
+    ],
+    "bounds_y": [
+      6.7,
+      205.0
+    ],
+    "z_range": [
+      68.53,
+      88.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 515.76,
+    "fits_256": true,
+    "overhang_mm2": 0.0
+  },
+  "V5_lid_right_sealed.stl": {
+    "extents_mm": [
+      222.1,
+      198.3,
+      19.53
+    ],
+    "bounds_x": [
+      241.3,
+      463.4
+    ],
+    "bounds_y": [
+      4.5,
+      202.8
+    ],
+    "z_range": [
+      68.57,
+      88.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 332.34,
+    "fits_256": true,
+    "overhang_mm2": 0.1
+  },
+  "V5_rear_cable_comb.stl": {
+    "extents_mm": [
+      26.4,
+      4.0,
+      69.4
+    ],
+    "bounds_x": [
+      21.3,
+      47.7
+    ],
+    "bounds_y": [
+      201.0,
+      205.0
+    ],
+    "z_range": [
+      6.3,
+      75.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 4.06,
+    "fits_256": true,
+    "overhang_mm2": 136.0
+  },
+  "V5_splice_plate_front.stl": {
+    "extents_mm": [
+      32.0,
+      12.0,
+      4.0
+    ],
+    "bounds_x": [
+      225.3,
+      257.3
+    ],
+    "bounds_y": [
+      18.0,
+      30.0
+    ],
+    "z_range": [
+      80.1,
+      84.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 1.13,
+    "fits_256": true,
+    "overhang_mm2": 0.0
+  },
+  "V5_splice_plate_rear.stl": {
+    "extents_mm": [
+      23.0,
+      11.4,
+      4.0
+    ],
+    "bounds_x": [
+      229.8,
+      252.8
+    ],
+    "bounds_y": [
+      190.8,
+      202.2
+    ],
+    "z_range": [
+      80.1,
+      84.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "volume_cm3": 0.65,
+    "fits_256": true,
+    "overhang_mm2": 0.0
+  }
+}
